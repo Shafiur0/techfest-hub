@@ -6,7 +6,6 @@ import {
   CheckCircle2,
   Clock,
   ExternalLink,
-  LayoutDashboard,
   MapPin,
   QrCode,
   Sparkles,
@@ -117,13 +116,6 @@ export default async function HomePage() {
               >
                 <Award className="h-4 w-4 text-amber-400" />
                 Get Pass & Certificate
-              </Link>
-              <Link
-                href="/admin"
-                className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-5 py-3.5 text-sm font-medium text-zinc-300 transition hover:border-white/20 hover:text-white"
-              >
-                <LayoutDashboard className="h-4 w-4" />
-                Organizer Portal
               </Link>
             </div>
           </div>
@@ -352,9 +344,6 @@ export default async function HomePage() {
             </Link>
             <Link href="/certificate" className="hover:text-zinc-300">
               Certificates
-            </Link>
-            <Link href="/admin" className="hover:text-zinc-300">
-              Admin Dashboard
             </Link>
           </div>
         </div>

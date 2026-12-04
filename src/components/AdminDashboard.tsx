@@ -351,13 +351,6 @@ export default function AdminDashboard({
               {authLoading ? "Verifying..." : "Unlock Dashboard"}
             </button>
           </form>
-
-          <p className="mt-5 text-center text-xs text-zinc-500">
-            Local default password:{" "}
-            <code className="rounded bg-white/10 px-1.5 py-0.5 text-zinc-300">
-              techfest2026
-            </code>
-          </p>
         </div>
       </div>
     );

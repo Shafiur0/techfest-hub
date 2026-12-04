@@ -5,7 +5,6 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import {
   Award,
-  LayoutDashboard,
   Menu,
   Sparkles,
   Ticket,
@@ -17,7 +16,6 @@ const NAV_LINKS = [
   { href: "/#tracks", label: "Tracks" },
   { href: "/#schedule", label: "Schedule" },
   { href: "/certificate", label: "Certificate & Pass", icon: Award },
-  { href: "/admin", label: "Organizer Dashboard", icon: LayoutDashboard },
 ];
 
 export default function Navbar() {
